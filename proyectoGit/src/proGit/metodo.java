@@ -1,0 +1,7 @@
+package proGit;
+
+public class metodo {
+	public static void main () {
+		System.out.println("Mi primer commit");
+	}
+}
